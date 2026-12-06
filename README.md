@@ -14,11 +14,11 @@ x install NTrace-core
 
 ## Code insight
 
-Total: **92,447** lines of code across **452** files in the top 5 languages.
+Total: **92,826** lines of code across **454** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 85,200 | 2,429 | 8,892 | 419 |
+| Go | 85,579 | 2,432 | 8,915 | 421 |
 | Sh | 2,015 | 44 | 169 | 15 |
 | JavaScript | 1,932 | 1 | 107 | 9 |
 | Python | 1,507 | 25 | 174 | 8 |
@@ -33,27 +33,27 @@ Total: **92,447** lines of code across **452** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.7.6` (2026-11-06)
-- **Last commit**: 2026-11-26
+- **Last commit**: 2026-12-06
 - **Assets in release**: 99
 
 ## Popularity
 
-- **Stars**: 8,397 · **Forks**: 501 · **Open issues**: 155 · **Contributors**: 28
+- **Stars**: 8,397 · **Forks**: 502 · **Open issues**: 155 · **Contributors**: 28
 
 ## Totals (cumulative)
 
-- **Releases**: 97 · **Merged PRs**: 139 · **Open PRs**: 0 · **Closed issues**: 154 · **Open issues**: 1 · **Commits**: 1738
+- **Releases**: 97 · **Merged PRs**: 140 · **Open PRs**: 0 · **Closed issues**: 154 · **Open issues**: 1 · **Commits**: 1752
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 1 | 3 | 0 | 1 | 1 | 22 |
-| last60d | 2026-10-06 | 3 | 4 | 0 | 2 | 1 | 45 |
-| 90d | 2026-09-06 | 3 | 7 | 0 | 2 | 1 | 92 |
-| last180d | 2026-06-08 | 6 | 15 | 0 | 9 | 1 | 264 |
-| 360d | 2025-12-10 | 11 | 29 | 0 | 15 | 1 | 478 |
-| last720d | 2024-12-15 | 18 | 48 | 0 | 42 | 1 | 859 |
+| 30d | 2026-11-06 | 1 | 4 | 0 | 1 | 1 | 0 |
+| last60d | 2026-10-07 | 3 | 5 | 0 | 2 | 1 | 0 |
+| 90d | 2026-09-07 | 3 | 8 | 0 | 2 | 1 | 0 |
+| last180d | 2026-06-09 | 6 | 16 | 0 | 9 | 1 | 0 |
+| 360d | 2025-12-11 | 11 | 30 | 0 | 15 | 1 | 0 |
+| last720d | 2024-12-16 | 18 | 49 | 0 | 42 | 1 | 873 |
 
 ## Release assets
 
@@ -168,4 +168,4 @@ Install metadata for NTrace-core lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T01:28:14Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T07:21:14Z._
