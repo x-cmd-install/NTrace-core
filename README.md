@@ -32,132 +32,132 @@ Total: **92,826** lines of code across **454** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v1.7.6` (2026-11-06)
+- **Latest**: `v1.7.7` (2026-12-06)
 - **Last commit**: 2026-12-06
 - **Assets in release**: 99
 
 ## Popularity
 
-- **Stars**: 8,397 · **Forks**: 502 · **Open issues**: 155 · **Contributors**: 28
+- **Stars**: 8,405 · **Forks**: 503 · **Open issues**: 155 · **Contributors**: 28
 
 ## Totals (cumulative)
 
-- **Releases**: 97 · **Merged PRs**: 140 · **Open PRs**: 0 · **Closed issues**: 154 · **Open issues**: 1 · **Commits**: 1752
+- **Releases**: 98 · **Merged PRs**: 140 · **Open PRs**: 0 · **Closed issues**: 154 · **Open issues**: 1 · **Commits**: 1752
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 1 | 4 | 0 | 1 | 1 | 0 |
-| last60d | 2026-10-07 | 3 | 5 | 0 | 2 | 1 | 0 |
-| 90d | 2026-09-07 | 3 | 8 | 0 | 2 | 1 | 0 |
-| last180d | 2026-06-09 | 6 | 16 | 0 | 9 | 1 | 0 |
-| 360d | 2025-12-11 | 11 | 30 | 0 | 15 | 1 | 0 |
-| last720d | 2024-12-16 | 18 | 49 | 0 | 42 | 1 | 873 |
+| 30d | 2026-11-08 | 1 | 4 | 0 | 1 | 1 | 33 |
+| last60d | 2026-10-09 | 4 | 5 | 0 | 2 | 1 | 57 |
+| 90d | 2026-09-09 | 4 | 7 | 0 | 2 | 1 | 59 |
+| last180d | 2026-06-11 | 7 | 16 | 0 | 9 | 1 | 267 |
+| 360d | 2025-12-13 | 12 | 30 | 0 | 14 | 1 | 487 |
+| last720d | 2024-12-18 | 19 | 49 | 0 | 42 | 1 | 869 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [nexttrace-tiny_android_arm64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/nexttrace-tiny_android_arm64) | 15.0 MiB | `other` |
-| [nexttrace-tiny_darwin_amd64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/nexttrace-tiny_darwin_amd64) | 14.4 MiB | `native/darwin/x64` |
-| [nexttrace-tiny_darwin_arm64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/nexttrace-tiny_darwin_arm64) | 13.4 MiB | `native/darwin/arm64` |
-| [nexttrace-tiny_darwin_universal](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/nexttrace-tiny_darwin_universal) | 27.8 MiB | `native/darwin/x64` |
-| [nexttrace-tiny_dragonfly_amd64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/nexttrace-tiny_dragonfly_amd64) | 14.0 MiB | `other` |
-| [nexttrace-tiny_freebsd_386](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/nexttrace-tiny_freebsd_386) | 13.1 MiB | `other` |
-| [nexttrace-tiny_freebsd_amd64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/nexttrace-tiny_freebsd_amd64) | 14.0 MiB | `other` |
-| [nexttrace-tiny_freebsd_arm64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/nexttrace-tiny_freebsd_arm64) | 13.1 MiB | `other` |
-| [nexttrace-tiny_freebsd_armv7](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/nexttrace-tiny_freebsd_armv7) | 13.4 MiB | `other` |
-| [nexttrace-tiny_linux_386](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/nexttrace-tiny_linux_386) | 5.0 MiB | `other` |
-| [nexttrace-tiny_linux_amd64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/nexttrace-tiny_linux_amd64) | 5.6 MiB | `native/linux/x64` |
-| [nexttrace-tiny_linux_arm64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/nexttrace-tiny_linux_arm64) | 4.9 MiB | `native/linux/arm64` |
-| [nexttrace-tiny_linux_armv5](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/nexttrace-tiny_linux_armv5) | 13.6 MiB | `native/linux/arm` |
-| [nexttrace-tiny_linux_armv6](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/nexttrace-tiny_linux_armv6) | 13.5 MiB | `native/linux/arm` |
-| [nexttrace-tiny_linux_armv7](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/nexttrace-tiny_linux_armv7) | 5.0 MiB | `native/linux/arm` |
-| [nexttrace-tiny_linux_loong64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/nexttrace-tiny_linux_loong64) | 13.9 MiB | `other` |
-| [nexttrace-tiny_linux_mips](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/nexttrace-tiny_linux_mips) | 15.1 MiB | `other` |
-| [nexttrace-tiny_linux_mips64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/nexttrace-tiny_linux_mips64) | 15.4 MiB | `other` |
-| [nexttrace-tiny_linux_mips64le](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/nexttrace-tiny_linux_mips64le) | 15.4 MiB | `other` |
-| [nexttrace-tiny_linux_mipsle](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/nexttrace-tiny_linux_mipsle) | 15.1 MiB | `other` |
-| [nexttrace-tiny_linux_mipsle_softfloat](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/nexttrace-tiny_linux_mipsle_softfloat) | 15.1 MiB | `other` |
-| [nexttrace-tiny_linux_mips_softfloat](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/nexttrace-tiny_linux_mips_softfloat) | 15.1 MiB | `other` |
-| [nexttrace-tiny_linux_ppc64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/nexttrace-tiny_linux_ppc64) | 13.8 MiB | `other` |
-| [nexttrace-tiny_linux_ppc64le](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/nexttrace-tiny_linux_ppc64le) | 13.8 MiB | `other` |
-| [nexttrace-tiny_linux_riscv64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/nexttrace-tiny_linux_riscv64) | 12.5 MiB | `native/linux/riscv64` |
-| [nexttrace-tiny_linux_s390x](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/nexttrace-tiny_linux_s390x) | 14.4 MiB | `other` |
-| [nexttrace-tiny_openbsd_386](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/nexttrace-tiny_openbsd_386) | 13.1 MiB | `other` |
-| [nexttrace-tiny_openbsd_amd64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/nexttrace-tiny_openbsd_amd64) | 14.0 MiB | `other` |
-| [nexttrace-tiny_openbsd_arm64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/nexttrace-tiny_openbsd_arm64) | 13.0 MiB | `other` |
-| [nexttrace-tiny_openbsd_armv7](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/nexttrace-tiny_openbsd_armv7) | 13.4 MiB | `other` |
-| [nexttrace-tiny_windows_386.exe](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/nexttrace-tiny_windows_386.exe) | 13.8 MiB | `native/win/x64` |
-| [nexttrace-tiny_windows_amd64.exe](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/nexttrace-tiny_windows_amd64.exe) | 14.6 MiB | `native/win/x64` |
-| [nexttrace-tiny_windows_arm64.exe](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/nexttrace-tiny_windows_arm64.exe) | 13.4 MiB | `native/win/arm64` |
-| [nexttrace_android_arm64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/nexttrace_android_arm64) | 32.8 MiB | `other` |
-| [nexttrace_darwin_amd64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/nexttrace_darwin_amd64) | 32.1 MiB | `native/darwin/x64` |
-| [nexttrace_darwin_arm64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/nexttrace_darwin_arm64) | 29.8 MiB | `native/darwin/arm64` |
-| [nexttrace_darwin_universal](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/nexttrace_darwin_universal) | 61.8 MiB | `native/darwin/x64` |
-| [nexttrace_dragonfly_amd64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/nexttrace_dragonfly_amd64) | 31.6 MiB | `other` |
-| [nexttrace_freebsd_386](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/nexttrace_freebsd_386) | 29.4 MiB | `other` |
-| [nexttrace_freebsd_amd64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/nexttrace_freebsd_amd64) | 31.7 MiB | `other` |
-| [nexttrace_freebsd_arm64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/nexttrace_freebsd_arm64) | 29.3 MiB | `other` |
-| [nexttrace_freebsd_armv7](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/nexttrace_freebsd_armv7) | 30.2 MiB | `other` |
-| [nexttrace_linux_386](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/nexttrace_linux_386) | 10.5 MiB | `other` |
-| [nexttrace_linux_amd64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/nexttrace_linux_amd64) | 11.2 MiB | `native/linux/x64` |
-| [nexttrace_linux_arm64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/nexttrace_linux_arm64) | 9.7 MiB | `native/linux/arm64` |
-| [nexttrace_linux_armv5](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/nexttrace_linux_armv5) | 30.4 MiB | `native/linux/arm` |
-| [nexttrace_linux_armv6](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/nexttrace_linux_armv6) | 30.4 MiB | `native/linux/arm` |
-| [nexttrace_linux_armv7](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/nexttrace_linux_armv7) | 9.8 MiB | `native/linux/arm` |
-| [nexttrace_linux_loong64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/nexttrace_linux_loong64) | 31.0 MiB | `other` |
-| [nexttrace_linux_mips](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/nexttrace_linux_mips) | 33.9 MiB | `other` |
-| [nexttrace_linux_mips64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/nexttrace_linux_mips64) | 34.7 MiB | `other` |
-| [nexttrace_linux_mips64le](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/nexttrace_linux_mips64le) | 34.7 MiB | `other` |
-| [nexttrace_linux_mipsle](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/nexttrace_linux_mipsle) | 33.9 MiB | `other` |
-| [nexttrace_linux_mipsle_softfloat](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/nexttrace_linux_mipsle_softfloat) | 33.9 MiB | `other` |
-| [nexttrace_linux_mips_softfloat](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/nexttrace_linux_mips_softfloat) | 33.9 MiB | `other` |
-| [nexttrace_linux_ppc64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/nexttrace_linux_ppc64) | 31.0 MiB | `other` |
-| [nexttrace_linux_ppc64le](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/nexttrace_linux_ppc64le) | 31.0 MiB | `other` |
-| [nexttrace_linux_riscv64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/nexttrace_linux_riscv64) | 27.7 MiB | `native/linux/riscv64` |
-| [nexttrace_linux_s390x](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/nexttrace_linux_s390x) | 32.5 MiB | `other` |
-| [nexttrace_openbsd_386](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/nexttrace_openbsd_386) | 29.3 MiB | `other` |
-| [nexttrace_openbsd_amd64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/nexttrace_openbsd_amd64) | 31.7 MiB | `other` |
-| [nexttrace_openbsd_arm64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/nexttrace_openbsd_arm64) | 29.3 MiB | `other` |
-| [nexttrace_openbsd_armv7](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/nexttrace_openbsd_armv7) | 30.3 MiB | `other` |
-| [nexttrace_windows_386.exe](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/nexttrace_windows_386.exe) | 30.5 MiB | `native/win/x64` |
-| [nexttrace_windows_amd64.exe](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/nexttrace_windows_amd64.exe) | 32.6 MiB | `native/win/x64` |
-| [nexttrace_windows_arm64.exe](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/nexttrace_windows_arm64.exe) | 29.7 MiB | `native/win/arm64` |
-| [ntr_android_arm64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/ntr_android_arm64) | 15.0 MiB | `other` |
-| [ntr_darwin_amd64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/ntr_darwin_amd64) | 14.4 MiB | `native/darwin/x64` |
-| [ntr_darwin_arm64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/ntr_darwin_arm64) | 13.4 MiB | `native/darwin/arm64` |
-| [ntr_darwin_universal](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/ntr_darwin_universal) | 27.8 MiB | `native/darwin/x64` |
-| [ntr_dragonfly_amd64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/ntr_dragonfly_amd64) | 14.0 MiB | `other` |
-| [ntr_freebsd_386](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/ntr_freebsd_386) | 13.1 MiB | `other` |
-| [ntr_freebsd_amd64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/ntr_freebsd_amd64) | 14.0 MiB | `other` |
-| [ntr_freebsd_arm64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/ntr_freebsd_arm64) | 13.1 MiB | `other` |
-| [ntr_freebsd_armv7](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/ntr_freebsd_armv7) | 13.4 MiB | `other` |
-| [ntr_linux_386](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/ntr_linux_386) | 5.0 MiB | `other` |
-| [ntr_linux_amd64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/ntr_linux_amd64) | 5.6 MiB | `native/linux/x64` |
-| [ntr_linux_arm64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/ntr_linux_arm64) | 4.9 MiB | `native/linux/arm64` |
-| [ntr_linux_armv5](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/ntr_linux_armv5) | 13.6 MiB | `native/linux/arm` |
-| [ntr_linux_armv6](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/ntr_linux_armv6) | 13.5 MiB | `native/linux/arm` |
-| [ntr_linux_armv7](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/ntr_linux_armv7) | 5.0 MiB | `native/linux/arm` |
-| [ntr_linux_loong64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/ntr_linux_loong64) | 13.9 MiB | `other` |
-| [ntr_linux_mips](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/ntr_linux_mips) | 15.1 MiB | `other` |
-| [ntr_linux_mips64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/ntr_linux_mips64) | 15.4 MiB | `other` |
-| [ntr_linux_mips64le](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/ntr_linux_mips64le) | 15.4 MiB | `other` |
-| [ntr_linux_mipsle](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/ntr_linux_mipsle) | 15.1 MiB | `other` |
-| [ntr_linux_mipsle_softfloat](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/ntr_linux_mipsle_softfloat) | 15.1 MiB | `other` |
-| [ntr_linux_mips_softfloat](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/ntr_linux_mips_softfloat) | 15.1 MiB | `other` |
-| [ntr_linux_ppc64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/ntr_linux_ppc64) | 13.8 MiB | `other` |
-| [ntr_linux_ppc64le](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/ntr_linux_ppc64le) | 13.8 MiB | `other` |
-| [ntr_linux_riscv64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/ntr_linux_riscv64) | 12.5 MiB | `native/linux/riscv64` |
-| [ntr_linux_s390x](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/ntr_linux_s390x) | 14.4 MiB | `other` |
-| [ntr_openbsd_386](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/ntr_openbsd_386) | 13.1 MiB | `other` |
-| [ntr_openbsd_amd64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/ntr_openbsd_amd64) | 14.0 MiB | `other` |
-| [ntr_openbsd_arm64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/ntr_openbsd_arm64) | 13.0 MiB | `other` |
-| [ntr_openbsd_armv7](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/ntr_openbsd_armv7) | 13.4 MiB | `other` |
-| [ntr_windows_386.exe](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/ntr_windows_386.exe) | 13.8 MiB | `native/win/x64` |
-| [ntr_windows_amd64.exe](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/ntr_windows_amd64.exe) | 14.6 MiB | `native/win/x64` |
-| [ntr_windows_arm64.exe](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/ntr_windows_arm64.exe) | 13.4 MiB | `native/win/arm64` |
+| [nexttrace-tiny_android_arm64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace-tiny_android_arm64) | 15.0 MiB | `other` |
+| [nexttrace-tiny_darwin_amd64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace-tiny_darwin_amd64) | 14.4 MiB | `native/darwin/x64` |
+| [nexttrace-tiny_darwin_arm64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace-tiny_darwin_arm64) | 13.4 MiB | `native/darwin/arm64` |
+| [nexttrace-tiny_darwin_universal](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace-tiny_darwin_universal) | 27.8 MiB | `native/darwin/x64` |
+| [nexttrace-tiny_dragonfly_amd64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace-tiny_dragonfly_amd64) | 14.0 MiB | `other` |
+| [nexttrace-tiny_freebsd_386](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace-tiny_freebsd_386) | 13.2 MiB | `other` |
+| [nexttrace-tiny_freebsd_amd64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace-tiny_freebsd_amd64) | 14.1 MiB | `other` |
+| [nexttrace-tiny_freebsd_arm64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace-tiny_freebsd_arm64) | 13.1 MiB | `other` |
+| [nexttrace-tiny_freebsd_armv7](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace-tiny_freebsd_armv7) | 13.4 MiB | `other` |
+| [nexttrace-tiny_linux_386](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace-tiny_linux_386) | 5.0 MiB | `other` |
+| [nexttrace-tiny_linux_amd64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace-tiny_linux_amd64) | 5.4 MiB | `native/linux/x64` |
+| [nexttrace-tiny_linux_arm64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace-tiny_linux_arm64) | 4.9 MiB | `native/linux/arm64` |
+| [nexttrace-tiny_linux_armv5](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace-tiny_linux_armv5) | 13.6 MiB | `native/linux/arm` |
+| [nexttrace-tiny_linux_armv6](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace-tiny_linux_armv6) | 13.5 MiB | `native/linux/arm` |
+| [nexttrace-tiny_linux_armv7](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace-tiny_linux_armv7) | 5.0 MiB | `native/linux/arm` |
+| [nexttrace-tiny_linux_loong64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace-tiny_linux_loong64) | 13.9 MiB | `other` |
+| [nexttrace-tiny_linux_mips](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace-tiny_linux_mips) | 15.1 MiB | `other` |
+| [nexttrace-tiny_linux_mips64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace-tiny_linux_mips64) | 15.4 MiB | `other` |
+| [nexttrace-tiny_linux_mips64le](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace-tiny_linux_mips64le) | 15.4 MiB | `other` |
+| [nexttrace-tiny_linux_mipsle](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace-tiny_linux_mipsle) | 15.1 MiB | `other` |
+| [nexttrace-tiny_linux_mipsle_softfloat](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace-tiny_linux_mipsle_softfloat) | 15.2 MiB | `other` |
+| [nexttrace-tiny_linux_mips_softfloat](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace-tiny_linux_mips_softfloat) | 15.2 MiB | `other` |
+| [nexttrace-tiny_linux_ppc64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace-tiny_linux_ppc64) | 13.8 MiB | `other` |
+| [nexttrace-tiny_linux_ppc64le](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace-tiny_linux_ppc64le) | 13.8 MiB | `other` |
+| [nexttrace-tiny_linux_riscv64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace-tiny_linux_riscv64) | 12.5 MiB | `native/linux/riscv64` |
+| [nexttrace-tiny_linux_s390x](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace-tiny_linux_s390x) | 14.4 MiB | `other` |
+| [nexttrace-tiny_openbsd_386](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace-tiny_openbsd_386) | 13.2 MiB | `other` |
+| [nexttrace-tiny_openbsd_amd64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace-tiny_openbsd_amd64) | 14.1 MiB | `other` |
+| [nexttrace-tiny_openbsd_arm64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace-tiny_openbsd_arm64) | 13.1 MiB | `other` |
+| [nexttrace-tiny_openbsd_armv7](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace-tiny_openbsd_armv7) | 13.4 MiB | `other` |
+| [nexttrace-tiny_windows_386.exe](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace-tiny_windows_386.exe) | 13.8 MiB | `native/win/x64` |
+| [nexttrace-tiny_windows_amd64.exe](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace-tiny_windows_amd64.exe) | 14.6 MiB | `native/win/x64` |
+| [nexttrace-tiny_windows_arm64.exe](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace-tiny_windows_arm64.exe) | 13.4 MiB | `native/win/arm64` |
+| [nexttrace_android_arm64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace_android_arm64) | 33.1 MiB | `other` |
+| [nexttrace_darwin_amd64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace_darwin_amd64) | 32.3 MiB | `native/darwin/x64` |
+| [nexttrace_darwin_arm64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace_darwin_arm64) | 30.0 MiB | `native/darwin/arm64` |
+| [nexttrace_darwin_universal](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace_darwin_universal) | 62.3 MiB | `native/darwin/x64` |
+| [nexttrace_dragonfly_amd64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace_dragonfly_amd64) | 31.9 MiB | `other` |
+| [nexttrace_freebsd_386](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace_freebsd_386) | 29.6 MiB | `other` |
+| [nexttrace_freebsd_amd64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace_freebsd_amd64) | 31.9 MiB | `other` |
+| [nexttrace_freebsd_arm64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace_freebsd_arm64) | 29.4 MiB | `other` |
+| [nexttrace_freebsd_armv7](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace_freebsd_armv7) | 30.4 MiB | `other` |
+| [nexttrace_linux_386](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace_linux_386) | 10.6 MiB | `other` |
+| [nexttrace_linux_amd64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace_linux_amd64) | 11.3 MiB | `native/linux/x64` |
+| [nexttrace_linux_arm64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace_linux_arm64) | 9.7 MiB | `native/linux/arm64` |
+| [nexttrace_linux_armv5](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace_linux_armv5) | 30.6 MiB | `native/linux/arm` |
+| [nexttrace_linux_armv6](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace_linux_armv6) | 30.6 MiB | `native/linux/arm` |
+| [nexttrace_linux_armv7](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace_linux_armv7) | 9.9 MiB | `native/linux/arm` |
+| [nexttrace_linux_loong64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace_linux_loong64) | 31.3 MiB | `other` |
+| [nexttrace_linux_mips](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace_linux_mips) | 34.1 MiB | `other` |
+| [nexttrace_linux_mips64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace_linux_mips64) | 34.9 MiB | `other` |
+| [nexttrace_linux_mips64le](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace_linux_mips64le) | 34.9 MiB | `other` |
+| [nexttrace_linux_mipsle](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace_linux_mipsle) | 34.1 MiB | `other` |
+| [nexttrace_linux_mipsle_softfloat](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace_linux_mipsle_softfloat) | 34.1 MiB | `other` |
+| [nexttrace_linux_mips_softfloat](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace_linux_mips_softfloat) | 34.2 MiB | `other` |
+| [nexttrace_linux_ppc64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace_linux_ppc64) | 31.3 MiB | `other` |
+| [nexttrace_linux_ppc64le](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace_linux_ppc64le) | 31.2 MiB | `other` |
+| [nexttrace_linux_riscv64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace_linux_riscv64) | 28.0 MiB | `native/linux/riscv64` |
+| [nexttrace_linux_s390x](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace_linux_s390x) | 32.8 MiB | `other` |
+| [nexttrace_openbsd_386](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace_openbsd_386) | 29.5 MiB | `other` |
+| [nexttrace_openbsd_amd64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace_openbsd_amd64) | 31.9 MiB | `other` |
+| [nexttrace_openbsd_arm64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace_openbsd_arm64) | 29.4 MiB | `other` |
+| [nexttrace_openbsd_armv7](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace_openbsd_armv7) | 30.4 MiB | `other` |
+| [nexttrace_windows_386.exe](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace_windows_386.exe) | 30.7 MiB | `native/win/x64` |
+| [nexttrace_windows_amd64.exe](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace_windows_amd64.exe) | 32.8 MiB | `native/win/x64` |
+| [nexttrace_windows_arm64.exe](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace_windows_arm64.exe) | 29.9 MiB | `native/win/arm64` |
+| [ntr_android_arm64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/ntr_android_arm64) | 15.0 MiB | `other` |
+| [ntr_darwin_amd64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/ntr_darwin_amd64) | 14.4 MiB | `native/darwin/x64` |
+| [ntr_darwin_arm64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/ntr_darwin_arm64) | 13.4 MiB | `native/darwin/arm64` |
+| [ntr_darwin_universal](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/ntr_darwin_universal) | 27.8 MiB | `native/darwin/x64` |
+| [ntr_dragonfly_amd64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/ntr_dragonfly_amd64) | 14.0 MiB | `other` |
+| [ntr_freebsd_386](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/ntr_freebsd_386) | 13.2 MiB | `other` |
+| [ntr_freebsd_amd64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/ntr_freebsd_amd64) | 14.1 MiB | `other` |
+| [ntr_freebsd_arm64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/ntr_freebsd_arm64) | 13.1 MiB | `other` |
+| [ntr_freebsd_armv7](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/ntr_freebsd_armv7) | 13.4 MiB | `other` |
+| [ntr_linux_386](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/ntr_linux_386) | 5.0 MiB | `other` |
+| [ntr_linux_amd64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/ntr_linux_amd64) | 5.6 MiB | `native/linux/x64` |
+| [ntr_linux_arm64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/ntr_linux_arm64) | 4.9 MiB | `native/linux/arm64` |
+| [ntr_linux_armv5](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/ntr_linux_armv5) | 13.6 MiB | `native/linux/arm` |
+| [ntr_linux_armv6](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/ntr_linux_armv6) | 13.5 MiB | `native/linux/arm` |
+| [ntr_linux_armv7](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/ntr_linux_armv7) | 5.0 MiB | `native/linux/arm` |
+| [ntr_linux_loong64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/ntr_linux_loong64) | 13.9 MiB | `other` |
+| [ntr_linux_mips](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/ntr_linux_mips) | 15.1 MiB | `other` |
+| [ntr_linux_mips64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/ntr_linux_mips64) | 15.4 MiB | `other` |
+| [ntr_linux_mips64le](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/ntr_linux_mips64le) | 15.4 MiB | `other` |
+| [ntr_linux_mipsle](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/ntr_linux_mipsle) | 15.1 MiB | `other` |
+| [ntr_linux_mipsle_softfloat](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/ntr_linux_mipsle_softfloat) | 15.1 MiB | `other` |
+| [ntr_linux_mips_softfloat](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/ntr_linux_mips_softfloat) | 15.2 MiB | `other` |
+| [ntr_linux_ppc64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/ntr_linux_ppc64) | 13.8 MiB | `other` |
+| [ntr_linux_ppc64le](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/ntr_linux_ppc64le) | 13.8 MiB | `other` |
+| [ntr_linux_riscv64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/ntr_linux_riscv64) | 12.5 MiB | `native/linux/riscv64` |
+| [ntr_linux_s390x](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/ntr_linux_s390x) | 14.4 MiB | `other` |
+| [ntr_openbsd_386](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/ntr_openbsd_386) | 13.2 MiB | `other` |
+| [ntr_openbsd_amd64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/ntr_openbsd_amd64) | 14.1 MiB | `other` |
+| [ntr_openbsd_arm64](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/ntr_openbsd_arm64) | 13.1 MiB | `other` |
+| [ntr_openbsd_armv7](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/ntr_openbsd_armv7) | 13.4 MiB | `other` |
+| [ntr_windows_386.exe](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/ntr_windows_386.exe) | 13.8 MiB | `native/win/x64` |
+| [ntr_windows_amd64.exe](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/ntr_windows_amd64.exe) | 14.6 MiB | `native/win/x64` |
+| [ntr_windows_arm64.exe](https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/ntr_windows_arm64.exe) | 13.4 MiB | `native/win/arm64` |
 
 ## Improve this data
 
@@ -168,4 +168,4 @@ Install metadata for NTrace-core lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:21:14Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:36:41Z._
