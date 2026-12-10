@@ -48,12 +48,12 @@ Total: **92,826** lines of code across **454** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 1 | 4 | 0 | 1 | 1 | 33 |
-| last60d | 2026-10-10 | 4 | 5 | 0 | 2 | 1 | 57 |
-| 90d | 2026-09-10 | 4 | 7 | 0 | 2 | 1 | 59 |
-| last180d | 2026-06-12 | 7 | 16 | 0 | 9 | 1 | 267 |
-| 360d | 2025-12-14 | 12 | 30 | 0 | 14 | 1 | 487 |
-| last720d | 2024-12-19 | 19 | 49 | 0 | 42 | 1 | 869 |
+| 30d | 2026-11-10 | 1 | 4 | 0 | 1 | 1 | 33 |
+| last60d | 2026-10-11 | 4 | 5 | 0 | 2 | 1 | 57 |
+| 90d | 2026-09-11 | 4 | 6 | 0 | 2 | 1 | 59 |
+| last180d | 2026-06-13 | 7 | 16 | 0 | 9 | 1 | 267 |
+| 360d | 2025-12-15 | 12 | 30 | 0 | 14 | 1 | 487 |
+| last720d | 2024-12-20 | 19 | 48 | 0 | 42 | 1 | 869 |
 
 ## Release assets
 
@@ -168,4 +168,4 @@ Install metadata for NTrace-core lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T11:12:13Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T15:38:23Z._
