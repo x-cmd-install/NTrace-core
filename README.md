@@ -38,22 +38,22 @@ Total: **92,826** lines of code across **454** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 8,436 · **Forks**: 507 · **Open issues**: 155 · **Contributors**: 28
+- **Stars**: 8,439 · **Forks**: 505 · **Open issues**: 156 · **Contributors**: 28
 
 ## Totals (cumulative)
 
-- **Releases**: 98 · **Merged PRs**: 140 · **Open PRs**: 0 · **Closed issues**: 154 · **Open issues**: 1 · **Commits**: 1752
+- **Releases**: 98 · **Merged PRs**: 140 · **Open PRs**: 0 · **Closed issues**: 154 · **Open issues**: 2 · **Commits**: 1752
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 1 | 3 | 0 | 0 | 1 | 12 |
-| last60d | 2026-10-22 | 3 | 5 | 0 | 2 | 1 | 46 |
-| 90d | 2026-09-22 | 4 | 5 | 0 | 2 | 1 | 59 |
-| last180d | 2026-06-24 | 6 | 15 | 0 | 9 | 1 | 263 |
-| 360d | 2025-12-26 | 12 | 30 | 0 | 14 | 1 | 484 |
-| last720d | 2024-12-31 | 19 | 47 | 0 | 41 | 1 | 864 |
+| 30d | 2026-11-22 | 1 | 3 | 0 | 0 | 2 | 12 |
+| last60d | 2026-10-23 | 3 | 5 | 0 | 2 | 2 | 46 |
+| 90d | 2026-09-23 | 4 | 5 | 0 | 2 | 2 | 59 |
+| last180d | 2026-06-25 | 6 | 15 | 0 | 9 | 2 | 263 |
+| 360d | 2025-12-27 | 12 | 30 | 0 | 14 | 2 | 484 |
+| last720d | 2025-01-01 | 19 | 47 | 0 | 40 | 2 | 864 |
 
 ## Release assets
 
@@ -168,4 +168,4 @@ Install metadata for NTrace-core lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:23:53Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:41:37Z._
