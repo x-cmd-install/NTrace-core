@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 15736888,
       "digest": "sha256:100c8076ad046ea88a9aca09c79902c1804bfd5f7771899457181f61c336b6ac",
-      "download_count": 49,
+      "download_count": 51,
       "created_at": "2026-12-06T09:37:37Z",
       "updated_at": "2026-12-06T09:37:44Z",
       "browser_download_url": "https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace-tiny_android_arm64"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 15089736,
       "digest": "sha256:18d2726e1ff52132c49586f6e5590b580e621fdf6b2c574ea512f9ac9ee2a440",
-      "download_count": 56,
+      "download_count": 58,
       "created_at": "2026-12-06T09:37:37Z",
       "updated_at": "2026-12-06T09:37:44Z",
       "browser_download_url": "https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace-tiny_darwin_amd64"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 14063106,
       "digest": "sha256:beaff5b078373cc5218851c9e71beca3201bc176266b1fd032aa1afd761ffbba",
-      "download_count": 57,
+      "download_count": 59,
       "created_at": "2026-12-06T09:37:37Z",
       "updated_at": "2026-12-06T09:37:43Z",
       "browser_download_url": "https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace-tiny_darwin_arm64"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 29169154,
       "digest": "sha256:a5a0c775a20013b6c566601cbc7204dc2d608b0f050104c67daa856e7c4747ea",
-      "download_count": 26,
+      "download_count": 27,
       "created_at": "2026-12-06T09:37:37Z",
       "updated_at": "2026-12-06T09:37:46Z",
       "browser_download_url": "https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace-tiny_darwin_universal"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 14717088,
       "digest": "sha256:2c69b386f428c56c0a02599f3ed1451d80bf034be26262a1f86366f8a4b467f5",
-      "download_count": 23,
+      "download_count": 24,
       "created_at": "2026-12-06T09:37:37Z",
       "updated_at": "2026-12-06T09:37:45Z",
       "browser_download_url": "https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace-tiny_dragonfly_amd64"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 5640008,
       "digest": "sha256:2393463421e154f1f28c193d8108941d07783e941e69a2e950cca37f5b18df25",
-      "download_count": 377,
+      "download_count": 411,
       "created_at": "2026-12-06T09:37:37Z",
       "updated_at": "2026-12-06T09:37:40Z",
       "browser_download_url": "https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace-tiny_linux_amd64"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 5119248,
       "digest": "sha256:dd79d0147cce68e607ea77054e02c8d5de472fc86d8bb6be5fa5e1e32356eb69",
-      "download_count": 91,
+      "download_count": 97,
       "created_at": "2026-12-06T09:37:37Z",
       "updated_at": "2026-12-06T09:37:40Z",
       "browser_download_url": "https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace-tiny_linux_arm64"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 14155936,
       "digest": "sha256:de1200e07b10d5c834a44069a1c65e07beaac2c0357e0ef308544fb7a3f6c590",
-      "download_count": 8,
+      "download_count": 9,
       "created_at": "2026-12-06T09:37:37Z",
       "updated_at": "2026-12-06T09:37:43Z",
       "browser_download_url": "https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace-tiny_linux_armv6"
@@ -1147,7 +1147,7 @@
       "state": "uploaded",
       "size": 14468496,
       "digest": "sha256:419b0d0d2b0d7a345ede58dbb27f17a4833cf2960704baf739556e61a61267cd",
-      "download_count": 118,
+      "download_count": 121,
       "created_at": "2026-12-06T11:41:31Z",
       "updated_at": "2026-12-06T11:41:35Z",
       "browser_download_url": "https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace-tiny_windows_386.exe"
@@ -1183,7 +1183,7 @@
       "state": "uploaded",
       "size": 15333264,
       "digest": "sha256:841ffeef651fcf2d85c278dc5f4c8a409b787d5aff337b389eca9d01d5e44f43",
-      "download_count": 366,
+      "download_count": 399,
       "created_at": "2026-12-06T11:41:37Z",
       "updated_at": "2026-12-06T11:41:41Z",
       "browser_download_url": "https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace-tiny_windows_amd64.exe"
@@ -1219,7 +1219,7 @@
       "state": "uploaded",
       "size": 14021008,
       "digest": "sha256:57eec8fdc04d0567432066b126d5bc28ec957072a61648295f617c08a09f1c26",
-      "download_count": 156,
+      "download_count": 170,
       "created_at": "2026-12-06T11:41:43Z",
       "updated_at": "2026-12-06T11:41:48Z",
       "browser_download_url": "https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace-tiny_windows_arm64.exe"
@@ -1255,7 +1255,7 @@
       "state": "uploaded",
       "size": 34680664,
       "digest": "sha256:77692c9750d4e5096854f258d0f0f454b5553096e9a1725472779de325ef766f",
-      "download_count": 34,
+      "download_count": 35,
       "created_at": "2026-12-06T09:37:37Z",
       "updated_at": "2026-12-06T09:37:47Z",
       "browser_download_url": "https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace_android_arm64"
@@ -1291,7 +1291,7 @@
       "state": "uploaded",
       "size": 33850592,
       "digest": "sha256:6a655c38cdc23590031cdea3f1f7fda766387a1d91f21322b718193ddad35802",
-      "download_count": 49,
+      "download_count": 50,
       "created_at": "2026-12-06T09:37:37Z",
       "updated_at": "2026-12-06T09:37:47Z",
       "browser_download_url": "https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace_darwin_amd64"
@@ -1327,7 +1327,7 @@
       "state": "uploaded",
       "size": 31433106,
       "digest": "sha256:bab542511546207d12636b8b046e8e5c838df210c3c0d90a8b451b0544717313",
-      "download_count": 136,
+      "download_count": 140,
       "created_at": "2026-12-06T09:37:37Z",
       "updated_at": "2026-12-06T09:37:47Z",
       "browser_download_url": "https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace_darwin_arm64"
@@ -1363,7 +1363,7 @@
       "state": "uploaded",
       "size": 65298834,
       "digest": "sha256:99be9a4ba86f46125ae0277f6aca5df2d192d223e8ed6139ed26f2e5aeb22f4c",
-      "download_count": 74,
+      "download_count": 79,
       "created_at": "2026-12-06T09:37:37Z",
       "updated_at": "2026-12-06T09:37:47Z",
       "browser_download_url": "https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace_darwin_universal"
@@ -1471,7 +1471,7 @@
       "state": "uploaded",
       "size": 33456298,
       "digest": "sha256:bfa9a7833d4b00fbc5704cc59aed2ed13fa39d0b63665db0c48978c52de9bffd",
-      "download_count": 10,
+      "download_count": 12,
       "created_at": "2026-12-06T09:37:37Z",
       "updated_at": "2026-12-06T09:37:47Z",
       "browser_download_url": "https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace_freebsd_amd64"
@@ -1615,7 +1615,7 @@
       "state": "uploaded",
       "size": 11829656,
       "digest": "sha256:69d65ad1dfbbf25e7b59247e2c36bbc522b4f38080fe7813269d57acb72b897e",
-      "download_count": 13421,
+      "download_count": 15148,
       "created_at": "2026-12-06T09:37:37Z",
       "updated_at": "2026-12-06T09:37:42Z",
       "browser_download_url": "https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace_linux_amd64"
@@ -1651,7 +1651,7 @@
       "state": "uploaded",
       "size": 10213628,
       "digest": "sha256:24779f3c79a6d87b46c9b8b8dff5ffb5f6a781404f706f6c7385fa2bb8d50c8f",
-      "download_count": 841,
+      "download_count": 907,
       "created_at": "2026-12-06T09:37:37Z",
       "updated_at": "2026-12-06T09:37:42Z",
       "browser_download_url": "https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace_linux_arm64"
@@ -2335,7 +2335,7 @@
       "state": "uploaded",
       "size": 32173456,
       "digest": "sha256:d51b41d20be82d88153b19c25caf986eab6c0ab102200c16817983ec6e611075",
-      "download_count": 144,
+      "download_count": 150,
       "created_at": "2026-12-06T11:41:49Z",
       "updated_at": "2026-12-06T11:41:55Z",
       "browser_download_url": "https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace_windows_386.exe"
@@ -2371,7 +2371,7 @@
       "state": "uploaded",
       "size": 34387344,
       "digest": "sha256:1f2c500fd9b44ebf63f4641e281afe89d5c4cee7c6bb0e5ea46332d6ff348411",
-      "download_count": 1940,
+      "download_count": 2043,
       "created_at": "2026-12-06T11:41:56Z",
       "updated_at": "2026-12-06T11:42:01Z",
       "browser_download_url": "https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace_windows_amd64.exe"
@@ -2407,7 +2407,7 @@
       "state": "uploaded",
       "size": 31343504,
       "digest": "sha256:35d220ceca8a7e09ff8832a0cda1e172140d3496fc7ae0193677cdcf001f3fd6",
-      "download_count": 198,
+      "download_count": 215,
       "created_at": "2026-12-06T11:42:03Z",
       "updated_at": "2026-12-06T11:42:09Z",
       "browser_download_url": "https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace_windows_arm64.exe"
@@ -2803,7 +2803,7 @@
       "state": "uploaded",
       "size": 5870092,
       "digest": "sha256:7e97ddf5ff0a8e08fd7035b756d967c724abea83b81ffe78a051187165de6a72",
-      "download_count": 87,
+      "download_count": 90,
       "created_at": "2026-12-06T09:37:37Z",
       "updated_at": "2026-12-06T09:37:40Z",
       "browser_download_url": "https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/ntr_linux_amd64"
@@ -3523,7 +3523,7 @@
       "state": "uploaded",
       "size": 14465424,
       "digest": "sha256:3b9525997b8d4bf57745068e52e357f63f46a2554f1dff756e1d3219acee75d4",
-      "download_count": 100,
+      "download_count": 104,
       "created_at": "2026-12-06T11:42:10Z",
       "updated_at": "2026-12-06T11:42:14Z",
       "browser_download_url": "https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/ntr_windows_386.exe"
@@ -3559,7 +3559,7 @@
       "state": "uploaded",
       "size": 15330704,
       "digest": "sha256:2bf9dc80607ab2301f977f2fb3f3021cf2107842c6bf3560cf2dcdcbd04bb234",
-      "download_count": 281,
+      "download_count": 306,
       "created_at": "2026-12-06T11:42:15Z",
       "updated_at": "2026-12-06T11:42:20Z",
       "browser_download_url": "https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/ntr_windows_amd64.exe"
@@ -3595,7 +3595,7 @@
       "state": "uploaded",
       "size": 14018448,
       "digest": "sha256:3b9137212418bbe0e7aee8cb0f8431f0c2de853ed0d9af20faea3866ffc79ee6",
-      "download_count": 164,
+      "download_count": 183,
       "created_at": "2026-12-06T11:42:21Z",
       "updated_at": "2026-12-06T11:42:25Z",
       "browser_download_url": "https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/ntr_windows_arm64.exe"
